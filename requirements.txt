@@ -1,0 +1,6 @@
+# 项目依赖清单。安装：pip install -r requirements.txt
+# 第一个项目（猜数字）不需要任何第三方库，先留空。
+# 后面学到调 API 时，会在这里加上比如：
+# httpx
+# fastapi
+# python-dotenv
